@@ -95,7 +95,7 @@
     "stylelint": "^13.3.3",
     "stylelint-config-twbs-bootstrap": "^2.0.2",
     "terser": "^4.6.13",
-    "vnu-jar": "20.3.16"
+    "vnu-jar": "26.2.1"
   },
   "directories": {},
   "dist": {
